@@ -1,2 +1,5 @@
-# Java-Beginner-Programs
-My first Java programming projects.
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello GitHub!");
+    }
+}
